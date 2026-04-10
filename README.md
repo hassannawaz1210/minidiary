@@ -16,7 +16,7 @@ A simple diary app for the terminal, inspired by [Mini Diary](https://github.com
 Requires Go 1.21+.
 
 ```sh
-git clone https://github.com/hassan/minidiary.git
+git clone https://github.com/hassannawaz1210/minidiary.git
 cd minidiary
 go build -o minidiary .
 ```
